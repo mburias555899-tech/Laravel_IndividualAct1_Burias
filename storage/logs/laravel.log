@@ -1,0 +1,103 @@
+[2026-03-26 00:43:15] local.ERROR: Command "make:edit" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"make:edit\" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view at C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Application.php:759)
+[stacktrace]
+#0 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Application.php(298): Symfony/Component/Console/Application->find('make:edit')
+#1 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Application.php(195): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#2 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(198): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#3 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1235): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#4 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#5 {main}
+"} 
+[2026-03-26 00:46:28] local.ERROR: The "-m" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"-m\" option does not exist. at C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Input/ArgvInput.php:211)
+[stacktrace]
+#0 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Input/ArgvInput.php(113): Symfony/Component/Console/Input/ArgvInput->addShortOption('m', NULL)
+#1 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Input/ArgvInput.php(90): Symfony/Component/Console/Input/ArgvInput->parseShortOption('-m')
+#2 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Input/ArgvInput.php(77): Symfony/Component/Console/Input/ArgvInput->parseToken('-m', true)
+#3 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Input/Input.php(53): Symfony/Component/Console/Input/ArgvInput->parse()
+#4 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Command/Command.php(295): Symfony/Component/Console/Input/Input->bind(Object(Symfony/Component/Console/Input/InputDefinition))
+#5 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#6 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Application.php(1117): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#7 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Application.php(356): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Foundation/Console/ViewMakeCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#8 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/symfony/console/Application.php(195): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#9 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(198): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#10 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1235): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#11 C:/Users/USER/Desktop/Individual_Act1/Laravel_IndividualAct1_Burias/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#12 {main}
+"} 
